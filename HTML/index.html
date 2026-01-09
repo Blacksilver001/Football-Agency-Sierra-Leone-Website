@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Poppins:wght@300;400;600&family=Oswald:wght@400;600;700&family=Inter:wght@400;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
-
+   <link rel="stylesheet" href="../style.css">
+   <link rel="icon" type="image/png" href="../images/Asset 2.png">
     <meta charset="UTF-8">
     <title>Football Agency Sierra Leone</title>
 
@@ -10,18 +11,17 @@
     <meta name="author" content="David Silver Sawaneh">
     <meta name="description" content="Football Agency Sierra Leone is a premier sports agency dedicated to scouting, nurturing and promoting elite football talent across Sierra Leone and beyond.">
     
-    <link rel="icon" type="image/png" href="Asset 2.png">
-    <link rel="stylesheet" href="style.css">
+   
 </head>
 
 <body>
 
     <!-- HEADER + NAVIGATION -->
     <header>
-        <nav id="nav-bar">
-            <img src="Asset 2.png" alt="Football Agency Sierra Leone Logo" id="logo">
+        <nav id="nav-bar" aria-label="Primary navigation">
+            <img src="../images/Asset 2.png" alt="Football Agency Sierra Leone Logo" id="logo">
 
-            <ul class="nav-links">
+            <ul id="nav-links" class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="matches.html">Matches</a></li>
@@ -29,13 +29,17 @@
                 <li><a href="contact.html">Contact</a></li>
             </ul>
 
-            <div class="hamburger">
+            <div class="hamburger" role="button" aria-controls="nav-links" aria-expanded="false" tabindex="0">
                 <div></div>
                 <div></div>
                 <div></div>
             </div>
         </nav>
     </header>
+
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <span>Home</span>
+    </nav>
 
     <!-- HERO SECTION -->
     <section id="hero">
@@ -44,7 +48,8 @@
             <p>Elite management • Professional growth • Global opportunities</p>
         
             <a href="players.html" class="btn-primary">Meet Our Players</a>
-        <section class="stats-section">
+       
+            <section class="stats-section">
 
     <div class="stat-box">
         <span class="line"></span>
@@ -71,14 +76,19 @@
                 FOOTBALL TALENT
         </h2>
 
-        <video loading="lazy" id="hero-video" autoplay muted loop>
-            <source src="original.mp4" type="video/mp4">
+        <video loading="lazy" id="hero-video" autoplay muted loop poster="../images/banner.1.png">
+            <source src="../original.mp4" type="video/mp4">
             Your browser does not support the video tag.
         </video>
     </div>
-    <h2 class="link1">FOLLOW US ON </h2>
+    <div class="social-links" aria-label="Follow us">
+    <h2 class="link1">FOLLOW US</h2>
+     <a href="" class="social-link" target="_blank" rel="noopener noreferrer"> <img src="../images/facebook.png" alt="Facebook"></a>
+        <a href="" class="social-link" target="_blank" rel="noopener noreferrer"> <img src="../images/X.png" alt="X"></a>
+        <a href="" class="social-link" target="_blank" rel="noopener noreferrer"> <img src="../images/instagram.png" alt="Instagram"></a>
+    </div>
 
-    
+
 <section class="announcement-news">
     <div class="container">
 
@@ -91,6 +101,7 @@
             </p>
             <a href="#" class="announcement-btn">Read More</a>
         </div>
+   
 
         <!-- News Section -->
         <div class="news">
@@ -99,21 +110,21 @@
             <div class="news-grid">
 
                 <div class="news-card">
-                    <img src="images/news1.jpg" alt="news image">
+                    <img src="../images/gigapixel-img1.jpeg" alt="news image">
                     <h3>Youth U-17 Talent Camp Opens</h3>
                     <p>The national youth camp has officially opened with over 120 players attending.</p>
                     <a href="#">Read More →</a>
                 </div>
 
                 <div class="news-card">
-                    <img src="images/news2.jpg" alt="news image">
+                    <img src="../images/football.jpeg" alt="news image">
                     <h3>2025 Scouting Season Announced</h3>
                     <p>The new scouting calendar is out with expanded coverage across districts.</p>
                     <a href="#">Read More →</a>
                 </div>
 
                 <div class="news-card">
-                    <img src="images/news3.jpg" alt="news image">
+                    <img src="../images/BANNER2.jpeg" alt="news image">
                     <h3>Coach Development Program</h3>
                     <p>New UEFA-style training coming to Sierra Leone to empower young coaches.</p>
                     <a href="#">Read More →</a>
@@ -126,5 +137,27 @@
 </section>
 
 
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <div class="footer-brand">
+            <img src="../images/Asset 2.png" alt="FASL logo" id="footer-logo">
+            <p>Football Agency Sierra Leone • Excellence in scouting & representation</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="players.html">Players</a>
+            <a href="matches.html">Matches</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="footer-meta">
+            <p>© <span id="year">2026</span> Football Agency Sierra Leone. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="../script.js" defer></script>
 </body>
 </html>

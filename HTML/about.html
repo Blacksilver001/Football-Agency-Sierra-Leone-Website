@@ -6,16 +6,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="David Silver Sawaneh">
     <meta name="description" content="Learn more about Football Agency Sierra Leone, our mission">
-    <link rel="icon" type="image/png" href="Asset 2.png">
-    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="../images/Asset 2.png">
+    <link rel="stylesheet" href="../style.css">
 </head>
 
 <body>
  <header>
-        <nav id="nav-bar">
-            <img src="Asset 2.png" alt="Football Agency Sierra Leone Logo" id="logo">
+        <nav id="nav-bar" aria-label="Primary navigation">
+            <img src="../images/Asset 2.png" alt="Football Agency Sierra Leone Logo" id="logo">
 
-            <ul class="nav-links">
+            <ul id="nav-links" class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="matches.html">Matches</a></li>
@@ -23,7 +23,7 @@
                 <li><a href="contact.html">Contact</a></li>
             </ul>
 
-            <div class="hamburger">
+            <div class="hamburger" role="button" aria-controls="nav-links" aria-expanded="false" tabindex="0">
                 <div></div>
                 <div></div>
                 <div></div>
@@ -33,15 +33,15 @@
 
 
     
-        <nav class="breadcrumbs">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
             <a href="index.html">Home</a> &gt; <span>About</span>
         </nav>
    
 
     <!-- HERO SECTION -->
     <section class="about-hero">
-        <video loading="lazy" autoplay muted loop class="background-video">
-            <source src="Football Agency (1).mp4" type="video/mp4">
+        <video loading="lazy" autoplay muted loop class="background-video" poster="../images/banner.1.png">
+            <source src="../Football Agency (1).mp4" type="video/mp4">
         </video>
 
         <div class="about-text">
@@ -103,8 +103,8 @@
             to shaping disciplined athletes, building global partnerships, and contributing to the 
             growth of football in Sierra Leone and beyond.
         </p>
-        </div>
     </section>
+    </div>
 
    <section class="team-slider-section">
     <h2 class="team-title">Meet Our Team</h2>
@@ -113,21 +113,28 @@
 
         <!-- SLIDE 1 -->
         <div class="slide">
-            <img src="ceo.jpg" alt="Team Member">
+            <img src="../images/ceo.jpg" alt="Team Member">
             <h3>DAVID SILVER SAWANEH</h3>
             <p class="role">Founder & CEO</p>
         </div>
 
         <!-- SLIDE 2 -->
         <div class="slide">
-            <img src="staff1.jpg" alt="Team Member">
+            <img src="../images/staff1.jpg" alt="Team Member">
             <h3>JOHN KAMARA</h3>
             <p class="role">Head of Scouting</p>
         </div>
 
         <!-- SLIDE 3 -->
         <div class="slide">
-            <img src="birthday.jpg" alt="Team Member">
+            <img src="../images/birthday.jpg" alt="Team Member">
+            <h3>AISHA SESAY</h3>
+            <p class="role">Player Development Manager</p>
+        </div>
+
+        <!-- SLIDE 3 -->
+        <div class="slide">
+            <img src="../images/Jude.jpg" alt="Team Member">
             <h3>AISHA SESAY</h3>
             <p class="role">Player Development Manager</p>
         </div>
@@ -141,7 +148,29 @@
         <button id="nextBtn">&#10095;</button>
     </div>
 </section>
+<h1>WE CREATE <br>AND MAXIMIZE <br>OPPORTUNITIES <br> AND CAREERS</h1>
 
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <div class="footer-brand">
+            <img src="../images/Asset 2.png" alt="FASL logo" id="footer-logo">
+            <p>Football Agency Sierra Leone • Excellence in scouting & representation</p>
+        </div>
 
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="players.html">Players</a>
+            <a href="matches.html">Matches</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="footer-meta">
+            <p>© <span id="year">2026</span> Football Agency Sierra Leone. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="../script.js" defer></script>
 </body>
 </html>
